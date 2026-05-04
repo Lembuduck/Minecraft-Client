@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Client – Redefine your experience</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #0a0a0f 0%, #16161f 100%);
+            font-family: 'Segoe UI', 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
+            color: #eee;
+            line-height: 1.5;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        /* navigation */
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, #f8a5c2, #ff6b9d);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: #ccc;
+            text-decoration: none;
+            transition: 0.2s ease;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: #ff85b3;
+        }
+
+        .btn {
+            background: rgba(255, 107, 157, 0.15);
+            border: 1px solid rgba(255, 107, 157, 0.5);
+            padding: 0.6rem 1.4rem;
+            border-radius: 40px;
+            font-weight: 600;
+            color: #ffb7ce;
+            cursor: pointer;
+            transition: 0.2s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: #ff6b9d;
+            border: none;
+            color: #0a0a0f;
+            box-shadow: 0 4px 14px rgba(255, 107, 157, 0.25);
+        }
+
+        .btn-primary:hover {
+            background: #ff8ab5;
+            transform: scale(1.02);
+            color: #000;
+        }
+
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 4rem 0 3rem;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #ffffff, #ffb7ce);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #b0b0c0;
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+
+        .badge {
+            background: #1e1e2a;
+            padding: 0.3rem 0.9rem;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            font-family: monospace;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+            border: 1px solid #2c2c3a;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 2rem;
+            margin: 4rem 0;
+        }
+
+        .card {
+            background: rgba(20, 20, 30, 0.7);
+            backdrop-filter: blur(2px);
+            border-radius: 28px;
+            padding: 1.8rem;
+            border: 1px solid rgba(255, 107, 157, 0.2);
+            transition: all 0.2s;
+        }
+
+        .card:hover {
+            border-color: #ff6b9d;
+            background: rgba(30, 25, 40, 0.8);
+            transform: translateY(-3px);
+        }
+
+        .card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            color: #ffb7ce;
+        }
+
+        .card p {
+            color: #bcbcd0;
+        }
+
+        .download-section {
+            background: linear-gradient(120deg, #111118, #181822);
+            border-radius: 2rem;
+            padding: 2.5rem;
+            text-align: center;
+            margin: 2rem 0;
+            border: 1px solid #2a2a35;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            font-size: 0.8rem;
+            color: #7a7a8c;
+        }
+
+        @media (max-width: 700px) {
+            .hero h1 { font-size: 2.4rem; }
+            .nav { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="nav">
+        <div class="logo">✦ Bella Client</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Features</a>
+            <a href="#">Docs</a>
+            <a href="#">Download</a>
+        </div>
+        <a href="#" class="btn">Access panel</a>
+    </div>
+
+    <div class="hero">
+        <div class="badge">⚡ v2.4.0 – ghost update</div>
+        <h1>Bella Client<br>performance · elegance · control</h1>
+        <p>Lightweight, modular and undetectable framework for advanced game customization. Built for those who demand the best.</p>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
+            <a href="#" class="btn btn-primary">Download for Windows</a>
+            <a href="#" class="btn">GitHub →</a>
+        </div>
+    </div>
+
+    <div class="features">
+        <div class="card">
+            <h3>✨ Blazing fast</h3>
+            <p>Native rendering engine with zero overhead. Optimized for low-end PCs and high-FPS gameplay.</p>
+        </div>
+        <div class="card">
+            <h3>🛡️ Stealth mode</h3>
+            <p>Advanced injection techniques + runtime polymorphism. Stay under the radar.</p>
+        </div>
+        <div class="card">
+            <h3>🎨 Clean UI</h3>
+            <p>Modern, draggable interface with click-through protection and customizable themes.</p>
+        </div>
+        <div class="card">
+            <h3>⚙️ Module hub</h3>
+            <p>Reach, combat, visuals, world, and utilities — all modular, all toggleable.</p>
+        </div>
+    </div>
+
+    <div class="download-section">
+        <h2 style="margin-bottom: 0.5rem;">Ready to join the community?</h2>
+        <p style="margin-bottom: 1.5rem;">Bella Client is free, open-source, and updated weekly.</p>
+        <a href="#" class="btn btn-primary" style="padding: 0.8rem 2rem;">Download latest build (Bella_2.4.0)</a>
+        <p style="margin-top: 1.2rem; font-size: 0.75rem;">SHA-256: 4f1c7d… · <span style="color:#ff85b3;">100% clean</span> (user discretion advised)</p>
+    </div>
+
+    <footer>
+        <p>Bella Client is for educational purposes only. Misuse in online games violates their terms of service.<br>© 2026 Bella Labs — made with ☕ and late nights.</p>
+    </footer>
+</div>
+</body>
+</html>
